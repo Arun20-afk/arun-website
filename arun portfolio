@@ -1,0 +1,344 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arun Raj | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#030712;
+color:white;
+overflow-x:hidden;
+}
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+overflow:hidden;
+}
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(59,130,246,0.15);
+animation:float 12s infinite linear;
+}
+
+.circle:nth-child(1){
+width:300px;
+height:300px;
+left:5%;
+top:20%;
+}
+
+.circle:nth-child(2){
+width:250px;
+height:250px;
+right:10%;
+top:10%;
+}
+
+.circle:nth-child(3){
+width:350px;
+height:350px;
+left:35%;
+bottom:-50px;
+}
+
+@keyframes float{
+0%{transform:translateY(0px) rotate(0deg);}
+50%{transform:translateY(-50px) rotate(180deg);}
+100%{transform:translateY(0px) rotate(360deg);}
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+padding:20px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(15px);
+display:flex;
+justify-content:center;
+gap:30px;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-size:4.5rem;
+background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero h2{
+margin:20px 0;
+color:#cbd5e1;
+}
+
+.hero p{
+line-height:1.8;
+color:#94a3b8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:2.7rem;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.skills span{
+padding:12px 20px;
+background:linear-gradient(90deg,#38bdf8,#8b5cf6);
+border-radius:30px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:3rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg">
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Arun Raj</h1>
+<h2>B.Tech Mechanical Engineering Student | Researcher | Developer</h2>
+
+<p>
+Passionate Mechanical Engineering student with interests in Web Development,
+IoT, Embedded Systems, Artificial Intelligence, and Innovation. Dedicated
+to building impactful solutions that combine engineering knowledge with
+modern technology.
+</p>
+
+<a href="#projects" class="btn">Explore My Work</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Who Am I?</h3>
+<br>
+<p>
+I am Arun Raj, a B.Tech Mechanical Engineering student and technology
+enthusiast who enjoys creating innovative projects involving software,
+electronics, and engineering.
+</p>
+</div>
+
+<div class="card">
+<h3>My Mission</h3>
+<br>
+<p>
+To develop intelligent engineering solutions and continuously learn
+emerging technologies that contribute to society.
+</p>
+</div>
+
+<div class="card">
+<h3>Education</h3>
+<br>
+<p>
+Bachelor of Technology (B.Tech) in Mechanical Engineering with a strong
+interest in interdisciplinary innovation and research.
+</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+<span>Mechanical Engineering</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Python</span>
+<span>C Programming</span>
+<span>ESP32</span>
+<span>Arduino</span>
+<span>IoT</span>
+<span>GitHub</span>
+<span>Firebase</span>
+<span>Research</span>
+<span>Problem Solving</span>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Professional personal portfolio showcasing skills and achievements.</p>
+</div>
+
+<div class="card">
+<h3>ESP32 LED Control</h3>
+<p>Wireless LED control system using ESP32 and smartphone connectivity.</p>
+</div>
+
+<div class="card">
+<h3>IoT Monitoring System</h3>
+<p>Sensor-based real-time monitoring and data collection platform.</p>
+</div>
+
+<div class="card">
+<h3>Research Projects</h3>
+<p>Technology-focused engineering and innovation research activities.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>Email</p>
+<p>
+<a href="mailto:arunrasa1120@gmail.com">
+arunrasa1120@gmail.com
+</a>
+</p>
+
+<br>
+
+<p>GitHub</p>
+<p>
+<a href="https://github.com/Arun20-afk/internshipgcek" target="_blank">
+github.com/Arun20-afk/internshipgcek
+</a>
+</p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Arun Raj | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+```
